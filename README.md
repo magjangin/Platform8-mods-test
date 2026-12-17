@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # 8번 승강장 (Platform 8) - 통합 마스터 모드 (UE4SS)
 
 [![Game](https://img.shields.io/badge/Game-Platform_8_(8번_승강장)-orange.svg)](https://store.steampowered.com/app/2903560/)
