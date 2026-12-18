@@ -77,7 +77,7 @@
 ### 1. 前置要求
 1. 在 Steam 上安装 **《8号站台（Platform 8）》**。
 2. 将 [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) 的最新版本（x64）安装到游戏可执行文件所在的文件夹。
-   * 安装路径：`<게임설치경로>\Platform8\Binaries\Win64\`（`<게임설치경로>` = 游戏安装目录）
+   * 安装路径：`<游戏安装目录>\Platform8\Binaries\Win64\`
    * （`dwmapi.dll`、`ue4ss\` 文件夹等必须位于此处。游戏可执行文件名为 `Exit8-Win64-Shipping.exe`）
 
 ### 2. 放置模组文件
@@ -100,7 +100,7 @@
 ```
 
 ### 3. 启用模组（mods.txt）
-在 `<게임설치경로>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt` 中 `Keybinds : 1` 的上方添加下面这一行。
+在 `<游戏安装目录>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt` 中 `Keybinds : 1` 的上方添加下面这一行。
 
 ```ini
 Platform8_MasterMod : 1
