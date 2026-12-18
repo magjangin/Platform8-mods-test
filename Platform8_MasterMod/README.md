@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # 8번 승강장 (Platform 8) - 세이브 완전 초기화 & 즉시 8번 승강장 치트 모드
 **Platform8 MasterMod (v1.0 - UMG Anomaly HUD & Instant Platform 8)**
 
