@@ -77,7 +77,7 @@ KOTAKE CREATE の電車で異変を探すゲーム **『8番のりば（Platform
 ### 1. 事前に必要なもの
 1. Steam で **『8番のりば（Platform 8）』** をインストールします。
 2. [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) の最新リリース（x64）を、ゲームの実行ファイルがあるフォルダにインストールします。
-   * インストール先：`<게임설치경로>\Platform8\Binaries\Win64\`（`<게임설치경로>` = ゲームのインストールフォルダ）
+   * インストール先：`<ゲームインストールフォルダ>\Platform8\Binaries\Win64\`
    * （`dwmapi.dll`、`ue4ss\` フォルダなどがここにある必要があります。ゲームの実行ファイル名は `Exit8-Win64-Shipping.exe` です）
 
 ### 2. MOD ファイルの配置
@@ -100,7 +100,7 @@ KOTAKE CREATE の電車で異変を探すゲーム **『8番のりば（Platform
 ```
 
 ### 3. MOD の有効化（mods.txt）
-`<게임설치경로>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt` の `Keybinds : 1` の上に、次の行を追加します。
+`<ゲームインストールフォルダ>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt` の `Keybinds : 1` の上に、次の行を追加します。
 
 ```ini
 Platform8_MasterMod : 1

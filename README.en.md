@@ -77,7 +77,7 @@ It rebuilds the same set of features as the [The Exit 8 Master Mod](https://gith
 ### 1. Prerequisites
 1. Install ***Platform 8*** on Steam.
 2. Install the latest [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) release (x64) in the folder containing the game executable.
-   * Install path: `<게임설치경로>\Platform8\Binaries\Win64\` (`<게임설치경로>` = game installation folder)
+   * Install path: `<game installation folder>\Platform8\Binaries\Win64\`
    * (`dwmapi.dll`, the `ue4ss\` folder and so on must be located here. The game executable is named `Exit8-Win64-Shipping.exe`.)
 
 ### 2. Place the mod files
@@ -100,7 +100,7 @@ Copy the whole `Platform8_MasterMod` folder from this repository into the UE4SS 
 ```
 
 ### 3. Enable the mod (mods.txt)
-In `<게임설치경로>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt`, add the following line above `Keybinds : 1`.
+In `<game installation folder>\Platform8\Binaries\Win64\ue4ss\Mods\mods.txt`, add the following line above `Keybinds : 1`.
 
 ```ini
 Platform8_MasterMod : 1
